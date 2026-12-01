@@ -1,11 +1,58 @@
-.life-page {
-
+body {
+    color: white;
+    background-color: black;
 }
 
-.education-page {
-    
+a {
+    color: white;
 }
 
-.hobbies-page {
-    
+h1[alt="head"] {
+    text-align: center;
 }
+
+/* Topbar */
+
+.topbar {
+    display: flex;
+    background-color: white;
+    justify-content: space-around;
+    transition: 0.3s ease-in-out;
+}
+
+.topbar a {
+    color: black;
+}
+
+.topbar:has(a[alt="life"]:hover) {
+    background-color: green;
+}
+
+.topbar:has(a[alt="education"]:hover) {
+    background-color: red;
+}
+
+.topbar:has(a[alt="hobbies"]:hover) {
+    background-color: yellow;
+}
+
+/* Mainpage */
+
+.options {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: nowrap;
+}
+
+.options-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    text-align: center;
+    border: 15px solid white;
+    width: 25vw;
+    height: 60vh;
+}
+
