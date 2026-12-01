@@ -54,5 +54,11 @@ h1[alt="head"] {
     border: 15px solid white;
     width: 25vw;
     height: 60vh;
+    border-radius: 50px;
+    transition: 0.3s ease-in-out;
 }
 
+.options:has(.options-card[alt="life-card"]:hover) {
+    background-color: green;
+    color: green;
+}
