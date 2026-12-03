@@ -25,15 +25,15 @@ h1[alt="head"] {
 }
 
 .topbar:has(a[alt="life"]:hover) {
-    background-color: red;
+    background-color: rgb(204, 122, 122);
 }
 
 .topbar:has(a[alt="education"]:hover) {
-    background-color: rgb(60, 88, 88);
+    background-color: rgb(145, 189, 189);
 }
 
 .topbar:has(a[alt="hobbies"]:hover) {
-    background-color: yellow;
+    background-color: rgb(255, 154, 111);
 }
 
 /* Mainpage */
@@ -67,7 +67,7 @@ h1[alt="head"] {
 }
 
 .options-card[alt="life-card"]:hover {
-    border: 10px solid red;
+    border: 10px solid rgb(85, 28, 28);
 }
 
 .options-card[alt="education-card"]:hover {
@@ -75,5 +75,54 @@ h1[alt="head"] {
 }
 
 .options-card[alt="hobbies-card"]:hover {
-    border: 10px solid yellow;
+    border: 10px solid rgb(246, 75, 0);
+}
+
+/* Back */
+
+.back {
+    border: 3px solid white;
+    padding: 15px;
+    background-color: black;
+    border-radius: 50px;
+    position: absolute;
+}
+
+.life-page {
+    display: flex;
+    justify-content: space-around;
+}
+
+.life-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 25vw;
+    height: 60vh;
+    border: 5px solid rgb(85, 28, 28);
+    border-radius: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.life-cards img {
+    width: 20vw;
+}
+
+.life-cards[alt="biography"] {
+    color: black;
+    background-color: aliceblue;
+}
+
+.life-cards:hover {
+    border: 10px solid rgb(141, 126, 126);
+}
+
+.life-cards[alt="skills"] {
+    color: black;
+    background-color: white;
+}
+
+.life-cards[alt="art"] {
+    color: white;
+    background-color: blue;
 }
