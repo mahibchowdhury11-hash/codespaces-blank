@@ -1,6 +1,20 @@
+/* Base */
+
 body {
     color: white;
     background-color: black;
+}
+
+body[alt="biography"] {
+    background-color: rgb(85, 28, 28);
+}
+
+html {
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
 }
 
 a {
@@ -81,11 +95,13 @@ h1[alt="head"] {
 /* Back */
 
 .back {
-    border: 3px solid white;
+    border: 3px solid rgb(2, 0, 0);
     padding: 15px;
-    background-color: black;
+    background-color: rgb(236, 158, 158);
     border-radius: 50px;
     position: absolute;
+    margin-top: 25px;
+    margin-left: 25px;
 }
 
 .life-page {
@@ -125,4 +141,11 @@ h1[alt="head"] {
 .life-cards[alt="art"] {
     color: white;
     background-color: blue;
+}
+
+.biography {
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    border-radius: 50px;;
 }
