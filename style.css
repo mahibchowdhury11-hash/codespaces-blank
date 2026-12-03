@@ -58,8 +58,12 @@ h1[alt="head"] {
     transition: 0.3s ease-in-out;
 }
 
-img {
+.options img {
     width: 20vw;
+}
+
+.options-card[alt="education-card"] {
+    background-color: gray;
 }
 
 .options-card[alt="life-card"]:hover {
