@@ -25,11 +25,11 @@ h1[alt="head"] {
 }
 
 .topbar:has(a[alt="life"]:hover) {
-    background-color: green;
+    background-color: red;
 }
 
 .topbar:has(a[alt="education"]:hover) {
-    background-color: red;
+    background-color: rgb(60, 88, 88);
 }
 
 .topbar:has(a[alt="hobbies"]:hover) {
@@ -58,7 +58,18 @@ h1[alt="head"] {
     transition: 0.3s ease-in-out;
 }
 
-.options:has(.options-card[alt="life-card"]:hover) {
-    background-color: green;
-    color: green;
+img {
+    width: 20vw;
+}
+
+.options-card[alt="life-card"]:hover {
+    border: 10px solid red;
+}
+
+.options-card[alt="education-card"]:hover {
+    border: 10px solid rgb(60, 88, 88);
+}
+
+.options-card[alt="hobbies-card"]:hover {
+    border: 10px solid yellow;
 }
