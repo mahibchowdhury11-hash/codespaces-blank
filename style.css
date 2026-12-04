@@ -9,6 +9,10 @@ body[alt="biography"] {
     background-color: rgb(85, 28, 28);
 }
 
+body[alt="skills"] img{
+    width: 300px;
+}
+
 html {
     scrollbar-width: none;
 }
@@ -148,4 +152,52 @@ h1[alt="head"] {
     display: flex;
     flex-direction: column;
     border-radius: 50px;;
+}
+
+/* Skills */
+
+img[alt="Python"] {
+    border-radius: 25px;
+    border: 5px solid yellow;
+    transition: 0.3s ease-in-out;
+}
+
+img[alt="Python"]:hover {
+    rotate: 5deg;
+    border: 15px solid yellow;
+}
+
+img[alt="Bengali Flag"] {
+    border-radius: 25px;
+    border: 5px solid red;
+    transition: 0.3s ease-in-out;
+}
+
+img[alt="Bengali Flag"]:hover {
+    rotate: 5deg;
+    border: 15px solid red;
+}
+
+img[alt="basketball"] {
+    border-radius: 25px;
+    transition: 100s ease-in-out;
+}
+
+img[alt="basketball"]:hover {
+    rotate: 2352348deg;
+}
+
+.options-card[alt="Python"] {
+    color: black;
+    background-color: rgb(48, 105, 152);
+}
+
+.options-card[alt="bangla"] {
+    color: black;
+    background-color: rgb(60, 88, 88);
+}
+
+.options-card[alt="basketball"] {
+    color: black;
+    background-color: rgb(246, 75, 0);
 }
