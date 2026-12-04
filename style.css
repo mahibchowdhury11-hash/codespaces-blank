@@ -1,4 +1,7 @@
 /* Base */
+a {
+    text-decoration: none;
+}
 
 body {
     color: white;
