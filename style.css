@@ -204,3 +204,15 @@ img[alt="basketball"]:hover {
     color: black;
     background-color: rgb(246, 75, 0);
 }
+
+.options-card[alt="Python"]:hover {
+    border: 16px solid yellow;
+}
+
+.options-card[alt="bangla"]:hover {
+    border: 16px solid red;
+}
+
+.options-card[alt="basketball"]:hover {
+    border: 16px solid orange;
+}
