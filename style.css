@@ -4,6 +4,7 @@ a {
 }
 
 body {
+    margin: 0;
     color: white;
     background-color: black;
 }
@@ -36,8 +37,12 @@ h1[alt="head"] {
 
 .topbar {
     display: flex;
+    width: 100%;
+    box-sizing: border-box;
+    border: 2px solid black;
     background-color: white;
     justify-content: space-around;
+    align-items: center;
     transition: 0.3s ease-in-out;
 }
 
@@ -102,10 +107,24 @@ h1[alt="head"] {
 /* Back */
 
 .back {
+    display: inline-block;
+    margin: 15px 20px;
+    padding: 10px 20px;
     border: 3px solid rgb(2, 0, 0);
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 15px;
     padding: 15px;
     background-color: rgb(236, 158, 158);
-    border-radius: 50px;
+    transition: 0.3s ease-in-out;
+}
+
+.back:hover {
+    background-color: rgb(200, 110, 110);
+    border: 3px solid rgb(0, 255, 42);
+    transform: translaateX(-5px);
 }
 
 .life-page {

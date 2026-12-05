@@ -4,7 +4,25 @@ body {
     transition: 0.3s ease-in-out;
 }
 
+/* Topbar */
 
+.topbar{
+    transition: 0.3s ease-in-out;
+}
+
+.topbar:has(a[alt="python-topbar"]:hover) {
+    background-color: lightblue;
+}
+
+.topbar:has(a[alt="bangla-topbar"]:hover) {
+    background-color: lightgreen;
+}
+
+.topbar:has(a[alt="basketball-topbar"]:hover) {
+    background-color: lightsalmon;
+}
+
+/* Python */
 
 .python-cards {
     display: flex;
@@ -29,7 +47,7 @@ body {
     rotate: 1deg;
 }
 
-body:has(.python-cards:hover) {
+body:has(.python-cards[alt="color-change-python"]:hover) {
     background-color: lightblue;
 }
 
@@ -42,6 +60,5 @@ body:has(.python-cards:hover) {
 }
 
 .python-cards img:hover {
-
     background-color: white;
 }
