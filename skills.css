@@ -1,0 +1,47 @@
+body {
+    color: black;
+    background-color: yellow;
+    transition: 0.3s ease-in-out;
+}
+
+
+
+.python-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;   
+}
+
+.python {
+    background-color: lightblue;
+    border: 5px solid black;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 10px;
+    flex-wrap: wrap;
+    transition: 0.3s ease-in-out;
+    color: black;
+}
+
+.python:hover {
+    color: green;
+    background-color: yellow;
+    rotate: 1deg;
+}
+
+body:has(.python-cards:hover) {
+    background-color: lightblue;
+}
+
+.python-cards img {
+    width: 50vw;
+    border: 5px solid white;
+    border-radius: 15px;
+    background-color: black;
+    transition: 0.3s ease-in-out;
+}
+
+.python-cards img:hover {
+
+    background-color: white;
+}

@@ -106,9 +106,6 @@ h1[alt="head"] {
     padding: 15px;
     background-color: rgb(236, 158, 158);
     border-radius: 50px;
-    position: absolute;
-    margin-top: 25px;
-    margin-left: 25px;
 }
 
 .life-page {
