@@ -1,7 +1,14 @@
 body {
     color: black;
-    background-color: yellow;
     transition: 0.3s ease-in-out;
+}
+
+body[alt="bangla"] {
+    background-color:rgb(252, 160, 160);
+}
+
+body[alt="python"] {
+    background-color: yellow;
 }
 
 /* Topbar */
@@ -61,4 +68,50 @@ body:has(.python-cards[alt="color-change-python"]:hover) {
 
 .python-cards img:hover {
     background-color: white;
+}
+
+/* Bangladesh History */
+
+.bangla-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.bangla {
+    background-color: rgb(199, 247, 199);
+    border: 5px solid black;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 10px;
+    flex-wrap: wrap;
+    transition: 0.3s ease-in-out;
+    color: black;
+    border: 2px solid red;
+}
+
+.bangla:hover {
+    color: green;
+    background-color: rgb(252, 160, 160);
+    rotate: 1deg;
+    border: 2px solid green;
+}
+
+.bangla-cards img {
+    width: 20vw;
+    border: 5px solid red;
+    border-radius: 15px;
+    background-color: black;
+    transition: 0.3s ease-in-out;
+    padding: 250px;
+    align-items: center;
+}
+
+.bangla-cards img:hover {
+    background-color: red;
+    border: 5px solid green;
+}
+
+body:has(.bangla-cards[alt="color-change-bangla"]:hover) {
+    background-color:rgb(199, 247, 199);
 }
